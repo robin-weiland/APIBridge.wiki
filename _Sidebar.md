@@ -1,1 +1,0 @@
-![bridge](https://commons.wikimedia.org/wiki/File:University_Bridge_from_Ship_Canal_Bridge_-_01.jpg)
